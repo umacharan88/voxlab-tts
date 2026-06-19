@@ -1,0 +1,22 @@
+{
+  "short_name": "VoxLab TTS",
+  "name": "VoxLab AI Text-to-Speech Studio",
+  "description": "Professional studio-grade AI speech synthesis",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/512/speech-bubble.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "https://img.icons8.com/color/192/speech-bubble.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "display": "standalone",
+  "orientation": "portrait"
+}
