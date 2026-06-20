@@ -8,6 +8,7 @@ import path from 'path';
 import { createServer as createViteServer } from 'vite';
 import { GoogleGenAI } from '@google/genai';
 import dotenv from 'dotenv';
+import cors from 'cors';
 
 dotenv.config();
 
@@ -28,6 +29,12 @@ const ai = new GoogleGenAI({
 
 const app = express();
 const PORT = 3000;
+
+app.use(cors({
+  origin: '*',
+  methods: ['GET', 'POST', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}));
 
 // Increase payload limit for file uploads and audio payloads
 app.use(express.json({ limit: '50mb' }));

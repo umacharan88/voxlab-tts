@@ -136,8 +136,7 @@ export default function VoiceCloner({
       reader.onloadend = async () => {
         const base64data = (reader.result as string).split(',')[1];
         
-        const response = await fetch('/api/analyze-voice', {
-          method: 'POST',
+        const response = await fetch('https://voxlab-tts.onrender.com/api/analyze-voice', {
           headers: {
             'Content-Type': 'application/json',
           },
