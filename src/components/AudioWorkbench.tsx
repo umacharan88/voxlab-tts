@@ -105,7 +105,7 @@ export default function AudioWorkbench({
       reader.onloadend = async () => {
         try {
           const base64Content = (reader.result as string).split(',')[1];
-          const response = await fetch('/api/extract-text', {
+          const response = await fetch('https://voxlab-tts.onrender.com/api/extract-text', {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json',
@@ -211,7 +211,7 @@ export default function AudioWorkbench({
     }
 
     try {
-      const response = await fetch('/api/tts', {
+      const response = await fetch('https://voxlab-tts.onrender.com/api/tts', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
